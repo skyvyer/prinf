@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bruse Portfolio</title>
+  <meta name="description" content="Bruse Portfolio — профессиональные услуги дизайна и разработки. Портфолио, контакты, заказ услуг."/>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/icon.svg" alt="logo" class="logo" />
+        <span class="brand-title">Bruse</span>
+      </div>
+      <nav class="nav">
+        <a href="#home">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Bruse Portfolio</h1>
+        <p class="lead">Профессиональные услуги в области веб-разработки и дизайна. Аккуратные решения, внимание к деталям и сроки.</p>
+        <a class="cta" href="#contacts">Связаться</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Обо мне</h2>
+        <p>Я занимаюсь созданием проектов, которые сочетают в себе эстетику, функциональность и ясную структуру. В работе для меня важны аккуратность, понятность и ориентация на результат. Я постоянно развиваю свои навыки и изучаю новые инструменты, чтобы предлагать решения, которые соответствуют современным требованиям. Каждый проект — это возможность стать лучше и создать что-то ценное для клиентов и пользователей.</p>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2>Портфолио</h2>
+        <p>В этом разделе представлена подборка моих проектов. Здесь вы можете увидеть, как я работаю с задачами разного уровня сложности — от небольших индивидуальных работ до более комплексных решений. Каждая работа отражает мой подход: внимание к детали, аккуратный стиль и стремление к понятному и удобному результату. Я беру проекты, которые позволяют развиваться, экспериментировать и приносить реальную пользу.</p>
+        <div class="gallery">
+          <img src="images/your-photo-1.jpg" alt="project 1" />
+          <img src="images/your-photo-2.jpg" alt="project 2" />
+          <img src="images/your-photo-3.jpg" alt="project 3" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2>Контакты</h2>
+        <p>Готов обсудить ваш проект. Оставьте сообщение или используйте контактные данные.</p>
+
+        <form id="contactForm" class="form">
+          <label>
+            <span>Имя</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Сообщение</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Отправить</button>
+        </form>
+
+        <div class="contacts-info">
+          <p>Телефон: <a href="tel:+79991234567">+7 999 123 45 67</a></p>
+          <p>Email: <a href="mailto:example@mail.ru">example@mail.ru</a></p>
+        </div>
+
+        <div class="qr-block">
+          <p>QR — быстрый доступ:</p>
+          <!-- Позже сгенерируй QR и положи в images/qr.png, либо используй сервис -->
+          <img src="images/qr.png" alt="QR код" id="qrImage" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Bruse Portfolio. Все права защищены.</p>
+      <div class="socials">
+        <a href="#" aria-label="vk">VK</a>
+        <a href="#" aria-label="telegram">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
